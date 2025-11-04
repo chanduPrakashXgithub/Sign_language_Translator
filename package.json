@@ -1,9 +1,9 @@
 {
-  "name": "handsign-alphabet",
+  "name": "sign-language-translator",
   "private": true,
-  "description": "A simple ASL (American Sign Language) alphabet detection using TensorFlow and Handpose model",
+  "description": "A real-time sign language translator that converts hand gestures into text using TensorFlow and Handpose model.",
   "version": "0.1.0",
-  "author": "Syauqy <syauqyaziz@gmail.com>",
+  "author": "Chandu Prakash <youremail@example.com>",
   "dependencies": {
     "@chakra-ui/gatsby-plugin": "^1.0.0",
     "@chakra-ui/react": "^1.0.4",
@@ -26,9 +26,13 @@
     "prettier": "2.1.2"
   },
   "keywords": [
-    "gatsby"
+    "sign-language",
+    "tensorflow",
+    "handpose",
+    "react",
+    "translator"
   ],
-  "license": "0BSD",
+  "license": "MIT",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -36,6 +40,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/syauqy/handsign-tensorflow-gatsby"
+    "url": "https://github.com/chanduPrakashXgithub/Sign_language_Translator"
   }
 }
